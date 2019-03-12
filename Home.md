@@ -1,10 +1,25 @@
 # HueTF -> FortressOne Q/A
+Este é um documento colaborativo, qualquer coisa que você descubra e não esteja aqui favor comunicar!
 
 ### Q: Minhas armas estão em botões diferentes, como retorno ao original?
 **A:** Basta colocar no seu cfg `setinfo owi 1` (no caso de estar usando o client FortressOne, alterar no `autoexec.cfg` da pasta `/fortress`)
 
 ### Q: Não gostei do som de granada do FortressOne, como troco?
 **A:** Colocar o seu som de granada favorito na pasta `fortress/sound/` com o nome de grentimer.wav. Se não funcionar, entrar no pak0.pk3 e apagar o arquivo `sound/grentimer.wav`
+
+### Q: Não curti o som da gren e uso ela segurando até dar o tempo de soltar!
+
+Abra o arquivo config.cfg que está localizado no caminho, C:\Users\Seu usuário\AppData\Local\FortressOne\ezquake\configs\config.cfg e localize as linhas abaixo:
+
+bind e "gren1" altere deixando assim: bind e "+gren1"
+bind f "gren2" altere deixando assim: bind e "+gren2"
+
+salve as alterações e feche o arquivo.
+
+Agora localize o arquivo que está localizado no caminho, C:\Users\Seu usuário\AppData\Local\FortressOne\fortress\pak0.pk3 e abra o mesmo com o compactador Winrar, acesse a pasta sound e localize o arquivo chamado grentimer.wav delete, copie o som de gren da sua preferência e cole no lugar do que você deletou, agora renomei o mesmo para deixar com o mesmo nome do arquivo deletado, feche o arquivo e pronto, pode abrir o game e se divertir!
+
+Se você quer usar a gren pressionando a tecla e soltar pra depois pressionar novamente pra soltar a gren basta remover o sinal de + que tem antes do gren1 e gren2!
+
 
 ### Q: Meus configs de classe não estão executando, o que eu faço?
 **A:** Parece que `setinfo exec_class on` do HueTF não funciona para o FortressOne, que pede `setinfo exec_class 1`. Como sugestao, você pode manter seu `setinfo exec_class on` e adicionar `setinfo ec 1` no seu config para funcionar tanto no HueTF quanto no FortressOne (no caso de estar usando o client FortressOne, alterar no `autoexec.cfg` da pasta `/fortress`)
